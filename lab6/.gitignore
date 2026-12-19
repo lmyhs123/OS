@@ -1,0 +1,18 @@
+bin/
+obj/
+evidence/
+.*.log
+.qemu.out
+.gdb.in
+report-template/*.aux
+report-template/*.log
+report-template/*.toc
+report-template/*.out
+report-template/markdown-sha256.txt
+report-template/frontmatter.tex
+report-template/nku-style-preamble.tex
+tools/build_report.py
+
+# Unused nested copies from the course archive
+/kern/debug/Makefile
+/kern/process/tools/
